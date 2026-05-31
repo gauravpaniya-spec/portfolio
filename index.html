@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaurav Paniya | Data Science Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+header h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.3rem;
+    opacity:0.95;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#60a5fa;
+    font-size:2rem;
+}
+
+.about{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    font-size:1.1rem;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-6px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+    border:1px solid #334155;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#93c5fd;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+.tech{
+    margin-top:15px;
+    font-size:0.95rem;
+    color:#60a5fa;
+    font-weight:bold;
+}
+
+.education-card{
+    background:#1e293b;
+    max-width:700px;
+    margin:auto;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:1.1rem;
+}
+
+.contact a{
+    color:#60a5fa;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.5rem;
+    }
+
+    header p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Gaurav Paniya</h1>
+    <p>Data Science Student | Machine Learning Enthusiast | Data Analyst</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <p>
+            I am a B.Tech Computer Science Engineering (Data Science) student
+            passionate about Machine Learning, Data Analytics, Artificial Intelligence,
+            and Data Visualization. I enjoy building intelligent systems,
+            analyzing data, and creating impactful solutions that solve
+            real-world problems.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">NumPy</div>
+        <div class="skill">Scikit-Learn</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Data Analysis</div>
+        <div class="skill">Data Visualization</div>
+        <div class="skill">Streamlit</div>
+        <div class="skill">Flutter</div>
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>🌦 Climate AI</h3>
+            <p>
+                An AI-powered climate intelligence platform that predicts weather
+                conditions using Machine Learning models. It also includes a
+                Farmer Advisory System that provides recommendations for crop
+                planning, irrigation, and weather-related risk management.
+            </p>
+
+            <div class="tech">
+                Tech Stack: Python, Machine Learning, Pandas, Streamlit
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>📊 DataSeer</h3>
+            <p>
+                A Flutter-based data analytics application where users can upload
+                datasets, generate ML-based predictions, perform automated data
+                analysis, and download professional reports for further use.
+            </p>
+
+            <div class="tech">
+                Tech Stack: Flutter, Python, Machine Learning
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🏠 House Price Prediction Model</h3>
+            <p>
+                Developed a Machine Learning model capable of predicting house
+                prices using multiple features such as area, location,
+                number of rooms, and amenities. Applied data preprocessing,
+                feature engineering, and regression techniques.
+            </p>
+
+            <div class="tech">
+                Tech Stack: Python, Scikit-Learn, Pandas, NumPy
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="education-card">
+        <h3>B.Tech – Computer Science Engineering (Data Science)</h3>
+        <p>Currently Pursuing</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact">
+
+        <p>
+            📧 Email:
+            <a href="mailto:gauravpaniya@gmail.com">
+                gauravpaniya@gmail.com
+            </a>
+        </p>
+
+        <p>
+            💼 LinkedIn:
+            <a href="https://www.linkedin.com/in/gaurav-paniya-15967b226" target="_blank">
+                linkedin.com/in/gaurav-paniya-15967b226
+            </a>
+        </p>
+
+        <p>
+            💻 GitHub:
+            <a href="https://github.com/gauravpaniya-spec" target="_blank">
+                github.com/gauravpaniya-spec
+            </a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Gaurav Paniya | Data Science Portfolio</p>
+</footer>
+
+</body>
+</html>
